@@ -1,0 +1,75 @@
+/* --- Header --- */
+.header-container {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* --- Navegación Horizontal (Flexbox) --- */
+.horizontal-nav {
+  /* Fondo oscuro y texto claro para garantizar contraste WCAG */
+  background-color: #004080; 
+}
+
+.horizontal-nav ul {
+  list-style: none;
+  /* Aplicación de Flexbox para ordenación horizontal */
+  display: flex;
+  justify-content: space-around; 
+  align-items: center;
+  padding: 1rem;
+}
+
+.horizontal-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+/* Estado Focus: Accesibilidad por teclado (Tecla TAB) */
+.horizontal-nav a:focus {
+  outline: 3px solid #ffcc00; /* Indicador visual inequívoco */
+  background-color: #00264d;
+}
+
+.horizontal-nav a:hover {
+  background-color: #003366;
+}
+
+/* --- Main Content --- */
+.main-content {
+  flex: 1; /* Esta es la línea mágica que empuja el footer */
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.product-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 48%;
+}
+
+/* --- Footer --- */
+.footer-container {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
